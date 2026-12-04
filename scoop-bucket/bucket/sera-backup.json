@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "description": "Free, private, SHA-256 verified Windows backup & restore with drive-serial locking and local Wi-Fi phone sync.",
+  "homepage": "https://noanchors.org/install.html",
+  "license": {
+    "identifier": "Freeware",
+    "url": "https://github.com/alliancewinescorp-png/sera-backup/blob/main/LICENSE.txt"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/alliancewinescorp-png/sera-backup/releases/download/v1.0.0/SERA-Backup-1.0.0-win-x64-portable.zip",
+      "hash": "F7693B752C1EBCD37183A763F4AC3C87BB493637A38317B7FDB118A564A29AB2"
+    }
+  },
+  "bin": "SERA Backup Program.exe",
+  "shortcuts": [
+    [
+      "SERA Backup Program.exe",
+      "SERA Backup Program"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/alliancewinescorp-png/sera-backup"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/alliancewinescorp-png/sera-backup/releases/download/v$version/SERA-Backup-$version-win-x64-portable.zip"
+      }
+    }
+  }
+}
