@@ -1,0 +1,36 @@
+{
+  "version": "1.0.0",
+  "description": "Free, local-first Windows wholesale, inventory, UPC/QR invoicing, landed COGS & QuickBooks/IRS tax ERP built on native SQLite.",
+  "homepage": "https://noanchors.org/warehouse-master.html",
+  "license": {
+    "identifier": "Freeware",
+    "url": "https://github.com/alliancewinescorp-png/warehouse-master/blob/main/LICENSE.txt"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/alliancewinescorp-png/warehouse-master/releases/download/v1.0.0/Warehouse-Master-1.0.0-win-x64-portable.zip",
+      "hash": "EFB96DB5ED8D366225C95964E9FB28940A06D0F2E568C674DE805F218DE4DE12"
+    }
+  },
+  "bin": "Warehouse_Master.exe",
+  "shortcuts": [
+    [
+      "Warehouse_Master.exe",
+      "Warehouse_Master"
+    ]
+  ],
+  "persist": [
+    "Data",
+    "Exports"
+  ],
+  "checkver": {
+    "github": "https://github.com/alliancewinescorp-png/warehouse-master"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/alliancewinescorp-png/warehouse-master/releases/download/v$version/Warehouse-Master-$version-win-x64-portable.zip"
+      }
+    }
+  }
+}
