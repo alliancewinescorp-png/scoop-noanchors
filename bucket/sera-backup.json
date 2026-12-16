@@ -9,7 +9,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/alliancewinescorp-png/sera-backup/releases/download/v1.0.0/SERA-Backup-1.0.0-win-x64-portable.zip",
-      "hash": "F7693B752C1EBCD37183A763F4AC3C87BB493637A38317B7FDB118A564A29AB2"
+      "hash": "55C5E2789613AF23AC054418D13B77D6433A46D892776114287649C1BB1E7DB6"
     }
   },
   "bin": "SERA Backup Program.exe",
