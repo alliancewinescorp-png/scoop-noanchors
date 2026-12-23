@@ -1,0 +1,34 @@
+{
+  "version": "1.0.5",
+  "description": "100% offline, zero-cloud, zero-cookie personal budget and Profit/Loss tracker for Windows with 4 Cash categories, Brokerage & IRA stock tracking, offline receipt OCR, and private Home Wi-Fi sync.",
+  "homepage": "https://noanchors.org/clear-budget.html",
+  "license": "Freeware",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/alliancewinescorp-png/clear-budget/releases/download/v1.0.5/ClearBudget-Windows.exe",
+      "hash": "CF2F1853E560322C2F05DB6CCE01563356F6D7BFE91CC0684A5B77B12A85F497"
+    }
+  },
+  "bin": [
+    [
+      "ClearBudget-Windows.exe",
+      "clearbudget"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "ClearBudget-Windows.exe",
+      "ClearBudget"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/alliancewinescorp-png/clear-budget"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/alliancewinescorp-png/clear-budget/releases/download/v$version/ClearBudget-Windows.exe"
+      }
+    }
+  }
+}

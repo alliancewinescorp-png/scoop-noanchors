@@ -9,7 +9,7 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/alliancewinescorp-png/warehouse-master/releases/download/v1.0.0/Warehouse-Master-1.0.0-win-x64-portable.zip",
-      "hash": "EFB96DB5ED8D366225C95964E9FB28940A06D0F2E568C674DE805F218DE4DE12"
+      "hash": "3EE0286D108039677F162217EE83EB835A2A4F077D146372864A558C6593C649"
     }
   },
   "bin": "Warehouse_Master.exe",

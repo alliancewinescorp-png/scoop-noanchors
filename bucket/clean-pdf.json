@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.2",
   "description": "100% browser-free, zero-WebView, zero-network PDF studio (EN/ES) for organizing, true pixel-burn redacting, signing with optional AES-256 Legal PDF (Photo ID + ECDSA seal), cleaning metadata, compressing, and scanning.",
   "homepage": "https://noanchors.org/clean-pdf.html",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/alliancewinescorp-png/clean-pdf/releases/download/v1.1.0/ClearPDF-Windows.exe",
-      "hash": "49315DE48DD866F50DC016247E7A2FC430C7FB21E10F9730034523D1A34AFCD1"
+      "url": "https://github.com/alliancewinescorp-png/clean-pdf/releases/download/v1.1.2/ClearPDF-Windows.exe",
+      "hash": "E00CD055361CF8B1B3822F82D3AA8272DE532854BFDDA23A9C83BB5AC27BA1F3"
     }
   },
   "bin": [
